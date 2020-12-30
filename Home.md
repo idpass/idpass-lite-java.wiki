@@ -1,1 +1,8 @@
-Welcome to the idpass-lite-java wiki!
+## ID Pass Lite for Java
+
+`idpass-lite-java` is a Java wrapper for [`idpass-lite`](https://github.com/idpass/idpass-lite), a library to create and interact with secure and biometrically-binding QR code identity cards.
+
+### Table of Contents
+
+- [API Reference](https://github.com/idpass/idpass-lite-java/wiki/API-Reference)
+- [Building from source](https://github.com/idpass/idpass-lite-java/wiki/Building-from-source)
