@@ -11,3 +11,5 @@ ossrhPassword=<sonatype account credential here>
 ```
 
 From the project's root location, do: `.gradlew uploadArchives`
+
+TODO: Add steps regarding `gpg` and `secring.gpg` ...
