@@ -8,7 +8,7 @@ Sonatype uploads also require the use of `gpg`.
 
 This project's [build.gradle](https://github.com/idpass/idpass-lite-java/blob/reviewtestcases/build.gradle) already contains the [necessary](https://github.com/idpass/idpass-lite-java/blob/reviewtestcases/build.gradle#L164-L217) gradle blocks [described by Sonatype](https://central.sonatype.org/pages/gradle.html). 
 
-We still need to configure the credentials.
+We still need to setup the credentials.
 
 The first method to configure the needed credentials is to have a `gradle.properties` file in your `$HOME/.gradle/` folder having the below content:
 
