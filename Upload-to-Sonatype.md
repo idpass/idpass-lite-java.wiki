@@ -30,6 +30,12 @@ The jar file will be uploaded to Sonatype.
 
 ## Extra Step to prepare `secring.gpg`
 
+This step is due to historical reason and latest changes made in `gpg` which used to keep the public key pairs in two files: 
+- pubring.gpg
+- secring.gpg
+
+GPG realized that this separation in two files leds to inconsistencies so in GnuPG 2.1 version and above they merged the contents into one file `pubring.kbx` which is incompatible to the current sonatype signing plugin. Therefore, this extra step is required to prepare `secring.gpg`.
+
 ```
 gpg -K  # know your gpg keys and choose a key id to use
 gpg --send-keys --keyserver keyserver.ubuntu.com <key id>  # upload your chosen key id to a key server
