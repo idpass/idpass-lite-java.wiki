@@ -47,6 +47,8 @@ gpg --export-secret-keys -o /some/secure/path/secring.gpg  # this is for gpg com
 
 ## Upload to Sonatype in Gradle
 
+This is the final step.
+
 From the project's root location, open a terminal and do: `./gradlew uploadArchives`
 
 The jar file will be uploaded to Sonatype.
