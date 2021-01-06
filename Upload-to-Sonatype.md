@@ -31,7 +31,7 @@ The second method only works because of the project's `build.gradle` [reading th
 
 ## Upload to Sonatype in Gradle
 
-From the project's root location, do: `.gradlew uploadArchives`
+From the project's root location, open a terminal and do: `.gradlew uploadArchives`
 
 The jar file will be uploaded to Sonatype.
 
