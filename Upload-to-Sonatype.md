@@ -52,6 +52,8 @@ From the project's root location, open a terminal and do: `./gradlew uploadArchi
 The jar file will be uploaded to Sonatype.
 
 
+
+
 #### References
 - https://central.sonatype.org/pages/ossrh-guide.html
 - https://central.sonatype.org/pages/gradle.html 
