@@ -34,7 +34,7 @@ This step is due to historical reason and latest changes made in `gpg` which use
 - pubring.gpg
 - secring.gpg
 
-GPG realized that this separation in two files leds to inconsistencies so in GnuPG 2.1 version and above they merged the contents into one file `pubring.kbx` which is incompatible to the current sonatype signing plugin. Therefore, this extra step is required to prepare the familiar and compatible `secring.gpg`.
+GPG realized that this separation in two files leds to inconsistencies so in GnuPG 2.1 version and above they merged the contents into one file `pubring.kbx` which is incompatible to the current sonatype signing plugin. Therefore, this extra step is required to prepare the older but compatible `secring.gpg`.
 
 ```
 gpg -K  # know your gpg keys and choose a <key id> to use
