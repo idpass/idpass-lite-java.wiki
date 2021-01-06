@@ -31,12 +31,6 @@ export GPG_KEY_PASSPHRASE=<gpg password here>
 ```
 The second method only works because of the project's `build.gradle` [reading these environment variable](https://github.com/idpass/idpass-lite-java/blob/reviewtestcases/build.gradle#L34-L40).
 
-## Upload to Sonatype in Gradle
-
-From the project's root location, open a terminal and do: `./gradlew uploadArchives`
-
-The jar file will be uploaded to Sonatype.
-
 ## Extra Step to prepare `secring.gpg`
 
 This step is due to historical reason and latest changes made in `gpg` which originally keep the public key pairs in two files: 
@@ -50,6 +44,13 @@ gpg -K                                                     # know your gpg keys 
 gpg --send-keys --keyserver keyserver.ubuntu.com <key id>  # upload your chosen <key id> to a key server
 gpg --export-secret-keys -o /some/secure/path/secring.gpg  # this is for gpg compatibility
 ```
+
+## Upload to Sonatype in Gradle
+
+From the project's root location, open a terminal and do: `./gradlew uploadArchives`
+
+The jar file will be uploaded to Sonatype.
+
 
 #### References
 - https://central.sonatype.org/pages/ossrh-guide.html
