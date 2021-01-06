@@ -1,6 +1,6 @@
 # Configuration to upload to Sonatype
 
-Sonatype requires [new users to register](https://central.sonatype.org/pages/ossrh-guide.html) at https://issues.sonatype.org/secure/Dashboard.jspa. These credentials becomes `ossrhUsername` and `ossrhPassword`. 
+Sonatype requires [new users to register](https://central.sonatype.org/pages/ossrh-guide.html) at https://issues.sonatype.org/secure/Dashboard.jspa. These credentials becomes your `ossrhUsername` and `ossrhPassword`. 
 
 ## Setup credentials
 
