@@ -27,6 +27,7 @@ export GPG_KEYRING_FILE=/path/to/your/secring.gpg
 export GPG_KEY_ID=<gpg key ID here>
 export GPG_KEY_PASSPHRASE=<gpg password here>
 ```
+The second method works because of the project's `build.gradle` reading these environment variable.
 
 ## Upload to Sonatype in Gradle
 
