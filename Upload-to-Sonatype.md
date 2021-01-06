@@ -37,7 +37,7 @@ This step is due to historical reason and latest changes made in `gpg` which use
 GPG realized that this separation in two files leds to inconsistencies so in GnuPG 2.1 version and above they merged the contents into one file `pubring.kbx` which is incompatible to the current sonatype signing plugin. Therefore, this extra step is required to prepare the familiar and compatible `secring.gpg`.
 
 ```
-gpg -K  # know your gpg keys and choose a key id to use
+gpg -K  # know your gpg keys and choose a <key id> to use
 gpg --send-keys --keyserver keyserver.ubuntu.com <key id>  # upload your chosen key id to a key server
 gpg --export-secret-keys -o secring.gpg # this is for gpg compatibility
 ```
