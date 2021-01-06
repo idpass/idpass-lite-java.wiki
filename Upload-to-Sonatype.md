@@ -44,3 +44,4 @@ gpg --export-secret-keys -o secring.gpg # this is for gpg compatibility
 
 #### References
 - https://central.sonatype.org/pages/gradle.html 
+- https://gnupg.org/faq/whats-new-in-2.1.html#nosecring
