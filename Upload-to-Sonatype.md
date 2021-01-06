@@ -35,3 +35,6 @@ gpg -K  # know your gpg keys and choose a key id to use
 gpg --send-keys --keyserver keyserver.ubuntu.com <key id>  # upload your chosen key id to a key server
 gpg --export-secret-keys -o secring.gpg # this is for gpg compatibility
 ```
+
+### References
+- https://central.sonatype.org/pages/gradle.html 
