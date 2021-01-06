@@ -1,5 +1,7 @@
 # Configuration to upload to Sonatype
 
+Sonatype requires [new users to register](https://central.sonatype.org/pages/ossrh-guide.html) at https://issues.sonatype.org/secure/Dashboard.jspa. These credentials becomes `ossrhUsername` and `ossrhPassword`. 
+
 ## Setup credentials
 
 The first method is to have a `gradle.properties` file in your `$HOME/.gradle/` folder with the below content:
@@ -43,5 +45,6 @@ gpg --export-secret-keys -o /some/secure/path/secring.gpg  # this is for gpg com
 ```
 
 #### References
+- https://central.sonatype.org/pages/ossrh-guide.html
 - https://central.sonatype.org/pages/gradle.html 
 - https://gnupg.org/faq/whats-new-in-2.1.html#nosecring
