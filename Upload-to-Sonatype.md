@@ -37,7 +37,7 @@ The jar file will be uploaded to Sonatype.
 
 ## Extra Step to prepare `secring.gpg`
 
-This step is due to historical reason and latest changes made in `gpg` which used to keep the public key pairs in two files: 
+This step is due to historical reason and latest changes made in `gpg` which originally keep the public key pairs in two files: 
 - pubring.gpg
 - secring.gpg
 
