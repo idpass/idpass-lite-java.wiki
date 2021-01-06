@@ -27,7 +27,7 @@ export GPG_KEYRING_FILE=/path/to/your/secring.gpg
 export GPG_KEY_ID=<gpg key ID here>
 export GPG_KEY_PASSPHRASE=<gpg password here>
 ```
-The second method only works because of the project's `build.gradle` reading these environment variable.
+The second method only works because of the project's `build.gradle` [reading these environment variable](https://github.com/idpass/idpass-lite-java/blob/reviewtestcases/build.gradle#L34-L40).
 
 ## Upload to Sonatype in Gradle
 
