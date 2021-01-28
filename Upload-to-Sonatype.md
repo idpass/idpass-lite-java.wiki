@@ -47,12 +47,17 @@ gpg --export-secret-keys -o /some/secure/path/secring.gpg  # this is for gpg com
 
 ## Upload to Sonatype in Gradle
 
-This is the final step.
-
 From the project's root location, open a terminal and do: `./gradlew uploadArchives`
 
 The jar/aar file will be uploaded to Sonatype.
 
+## Make a release in Sonatype
+
+This is the final step. Login to https://oss.sonatype.org. Under **Build Promotion**, click *Staging Repositories*. In order for Sonatype to publish your artifact to Maven repositories, you need to do the close and release process:
+
+![Close](https://imgur.com/m1oAAqx.jpg)
+
+![Release](https://imgur.com/B9mqzFJ.jpg)
 
 #### References
 - https://central.sonatype.org/pages/ossrh-guide.html
