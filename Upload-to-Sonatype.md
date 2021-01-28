@@ -51,7 +51,7 @@ This is the final step.
 
 From the project's root location, open a terminal and do: `./gradlew uploadArchives`
 
-The jar file will be uploaded to Sonatype.
+The jar/aar file will be uploaded to Sonatype.
 
 
 #### References
