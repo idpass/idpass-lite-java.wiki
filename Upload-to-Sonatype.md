@@ -64,7 +64,7 @@ Login to https://oss.sonatype.org. Under **Build Promotion**, click *Staging Rep
 #### Do the Release
 ![Release](https://imgur.com/B9mqzFJ.jpg)
 
-Your component will be published to Central, typically within 10 minutes, though updates to search.maven.org can take up to two hours.
+Your component will be published to Central, typically within 10 minutes, though updates to [search.maven.org](https://search.maven.org/) can take up to two hours.
 
 #### References
 - https://central.sonatype.org/pages/ossrh-guide.html
