@@ -53,11 +53,15 @@ The jar/aar file will be uploaded to Sonatype.
 
 ## Make a release in Sonatype
 
-This is the final step. Login to https://oss.sonatype.org. Under **Build Promotion**, click *Staging Repositories*. In order for Sonatype to publish your artifact to Maven repositories, you need to do the close and release process:
+This is the final step. Login to https://oss.sonatype.org. Under **Build Promotion**, click *Staging Repositories*. In order for Sonatype to publish your artifact to Maven repositories, you need to do the close and release steps:
 
+### Close
 ![Close](https://imgur.com/m1oAAqx.jpg)
 
+### Release
 ![Release](https://imgur.com/B9mqzFJ.jpg)
+
+Your component will be published to Central, typically within 10 minutes, though updates to search.maven.org can take up to two hours.
 
 #### References
 - https://central.sonatype.org/pages/ossrh-guide.html
