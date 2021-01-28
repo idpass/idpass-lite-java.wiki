@@ -2,7 +2,7 @@
 
 Sonatype requires [new users to register](https://central.sonatype.org/pages/ossrh-guide.html) at https://issues.sonatype.org/secure/Dashboard.jspa. These credentials becomes your `ossrhUsername` and `ossrhPassword`. 
 
-Sonatype uploads also require the use of `gpg`.
+Sonatype uploads also require the use of `gpg` and that you have existing GPG keys.
 
 ## Gradle Setup
 
