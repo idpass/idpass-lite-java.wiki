@@ -10,7 +10,7 @@ This project's [build.gradle](https://github.com/idpass/idpass-lite-java/blob/re
 
 We still need to setup the credentials. There are two methods to setup the credentials.
 
-The first method to setup the needed credentials is to have a `gradle.properties` file in your `$HOME/.gradle/` folder having the below content:
+The first method to setup the needed credentials is to have a `gradle.properties` file in your `$HOME/.gradle/` folder with the below content:
 
 ```
 signing.keyId=<gpg key ID here>
